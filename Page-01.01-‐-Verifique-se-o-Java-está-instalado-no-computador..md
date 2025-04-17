@@ -1,5 +1,5 @@
 \
-**Page 01.01 - Verificar se está instalado o java, no computador?**
+**Page 01.01 - Verifique se o Java está instalado no computador.**
 
 
 ***
