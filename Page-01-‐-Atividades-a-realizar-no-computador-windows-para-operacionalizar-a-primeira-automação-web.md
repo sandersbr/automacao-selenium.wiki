@@ -4,11 +4,8 @@ Vamos apresentar as lista de atividades que vamos precisar realizar para operaci
 
 
 
-ATIVIDADES
-
-_sistema operacional windows_
-
-
+Atividades
+----
 * **Verificar se existe o java e o maven no computador?** 
 
   <ins>Se não existe</ins> , então:
