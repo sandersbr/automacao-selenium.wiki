@@ -1,6 +1,6 @@
 Conteúdo da página 01
-
-Vamos apresentar as atividades que vamos realizar para operacionalizar o computador para realizar nossa primeira automação web.
+----
+Vamos apresentar as lista de atividades que vamos precisar realizar para operacionalizar o computador para realizar nossa primeira automação web.
 
 
 
