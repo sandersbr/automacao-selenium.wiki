@@ -6,7 +6,7 @@ Vamos apresentar as lista de atividades que vamos precisar realizar para operaci
 
 Atividades
 ----
-* **Verificar se existe o java e o maven no computador?** 
+* **Verificar se está instalado o java e o maven no computador?** 
 
   <ins>Se não existe</ins> , então:
   > * Baixar e instalar o java.
