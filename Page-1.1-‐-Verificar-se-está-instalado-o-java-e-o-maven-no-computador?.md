@@ -1,5 +1,5 @@
 \
-**Page 1.1 - Verificar se existe o java e o maven no computador?**
+**Page 1.1 - Verificar se está instalado o java e o maven no computador?**
 
 
 ***
