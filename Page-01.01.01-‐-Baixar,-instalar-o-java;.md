@@ -29,7 +29,7 @@ Passo 1 - realizar a pesquisa e localizar o site www.java.com/pt-BR
 ~~~
 Passo 2 - realizar o download
 
-- ao no botão Download de Java para Desktops será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
+- ao clicar no botão Download de Java para Desktops será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
 - https://javadl.oracle.com/webapps/download/AutoDL?BundleId=252044_8a1589aa0fe24566b4337beee47c2d29
 ~~~
 ![image](https://github.com/user-attachments/assets/67988524-951d-45f7-9922-a239588975a5)
