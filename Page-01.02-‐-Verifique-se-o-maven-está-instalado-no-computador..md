@@ -1,5 +1,5 @@
 \
-**Page 01.02 - Verificar se está instalado o maven, no computador?**
+**Page 01.02 - Verifique se o maven está instalado no computador.**
 
 
 ***
