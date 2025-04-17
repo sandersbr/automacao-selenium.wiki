@@ -23,6 +23,11 @@ parte 1 - verificar se existe java instalado no seu computado windows:
  
   Exemplo: comando de teclado: winkey + R
 
+- Será exibida a janela executar. 
+
+  Nela digite o comando: cmd
+  E clique Enter
+
 - Será exibida a janela do prompt. 
 
   Nela digite o comando: java -version
