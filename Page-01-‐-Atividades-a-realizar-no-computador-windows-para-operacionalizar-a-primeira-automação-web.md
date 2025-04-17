@@ -36,8 +36,8 @@ ROTEIRO
   * PROJETO MAVEN
   * POM.xml
     * importar as bibliotecas do selenium incorporando as dependências do selenium no arquivo pom.xml
-  *Criar nossa classe para rodar o teste em selenium;
-  *Editar e executar o fonte da nossa primeira automação web;
+  * Criar nossa classe para rodar o teste em selenium;
+  * Editar e executar o fonte da nossa primeira automação web;
 	
 
 
