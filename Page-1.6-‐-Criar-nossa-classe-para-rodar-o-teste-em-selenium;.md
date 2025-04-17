@@ -1,0 +1,1 @@
+Page 1.6 - Criar nossa classe para rodar o teste em selenium;
