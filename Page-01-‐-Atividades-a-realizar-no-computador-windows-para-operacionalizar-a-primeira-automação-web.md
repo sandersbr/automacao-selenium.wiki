@@ -38,6 +38,33 @@ ROTEIRO
     * importar as bibliotecas do selenium incorporando as dependências do selenium no arquivo pom.xml
   * Criar nossa classe para rodar o teste em selenium;
   * Editar e executar o fonte da nossa primeira automação web;
+
+|Tópico|Subtopico|Detalhes|Link|
+|---|---|---|---|
+|JAVA|-|-|Link do artigo|
+| → |verificar||Link do artigo|
+| → |baixar||Link do artigo|
+| → |instalar||Link do artigo|
+| → |conferir||Link do artigo|
+|MAVEN|||Link do artigo|
+| → |verificar||Link do artigo|
+| → |baixar||Link do artigo|
+| → |instalar||Link do artigo|
+| → |conferir||Link do artigo|
+|VARIAVEIS DE AMBIENTE|||Link do artigo|
+| → |JAVA||Link do artigo|
+| → |MAVEN||Link do artigo|
+|DRIVER E BROWSER|||Link do artigo|
+| → |verificar||Link do artigo|
+| → |baixar||Link do artigo|
+| → |instalar||Link do artigo|
+| → |conferir||Link do artigo|
+|ECLIPSE IDE|||Link do artigo|
+| → |PROJETO MAVEN||Link do artigo|
+| → |POM.xml||Link do artigo|
+| → ||importar as bibliotecas do selenium incorporando as dependências do selenium ao arquivo pom.xml|Link do artigo|
+| → |Criar nossa classe para rodar o teste em selenium;||Link do artigo|
+| → |Editar e executar o fonte da nossa primeira automação web;||Link do artigo|
 	
 
 
