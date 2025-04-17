@@ -30,7 +30,7 @@ Passo 1 - verificar se existe o maven instalado no seu computador windows:
 
 - Será exibida a janela do prompt. 
 
-  Nela digite o comando: mvn -version
+  Nela digite o comando: mvn --version
 
 - Espera-se que sejam exibidas informações do java que está instalado no seu computador.
 
