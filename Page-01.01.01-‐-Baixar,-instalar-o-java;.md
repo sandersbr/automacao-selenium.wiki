@@ -8,7 +8,7 @@ Page 01.01.01 ‐ Baixar, instalar o java;
 
 
 \
-**EXEMPLO 1**
+**EXEMPLO 1 - através do site [www.java.com.br/](https://www.java.com/pt-BR/)**
 
 **passos**
 
