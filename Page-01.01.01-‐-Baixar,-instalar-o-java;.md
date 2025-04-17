@@ -7,13 +7,12 @@ Page 01.01.01 ‐ Baixar, instalar o java;
 * outro através do site ...
 
 ***
-\
 **EXEMPLO 1 - através do site [www.java.com.br/](https://www.java.com/pt-BR/)**
-
+***
 **passos**
 
 ~~~
-Passo 1 - verificar se existe java instalado no seu computado windows:
+Passo 1 - realizar a pesquisa e localizar o site www.java.com/pt-BR
 
 - abra seu browser
 - acesse a página de pesquisa. Em nosso exemplo: www.google.com
@@ -28,6 +27,8 @@ Passo 1 - verificar se existe java instalado no seu computado windows:
 ~~~
 ![image](https://github.com/user-attachments/assets/0cf2051d-3252-42bb-8eb1-2d90ee4e6d1b)
 ~~~
+Passo 2 - realizar o download
+
 - ao no botão Download de Java para Desktops será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
 - https://javadl.oracle.com/webapps/download/AutoDL?BundleId=252044_8a1589aa0fe24566b4337beee47c2d29
 ~~~
@@ -39,8 +40,7 @@ Passo 1 - verificar se existe java instalado no seu computado windows:
 
 ~~~
 ***
-\
-**EXEMPLO 1 - através do site [www.java.com.br/](https://www.java.com/pt-BR/)**
+**EXEMPLO 2 - através do site "..."**
 
 **passos**
 
