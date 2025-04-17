@@ -17,7 +17,7 @@
 **passos**
 
 ~~~
-parte 1 - verificar se existe o maven instalado no seu computador windows:
+Passo 1 - verificar se existe o maven instalado no seu computador windows:
 
 - Abra o prompt de comandos do windows.
  
@@ -40,5 +40,8 @@ parte 1 - verificar se existe o maven instalado no seu computador windows:
   Java version: 17, vendor: Azul Systems, Inc., runtime: C:\Program Files\Java\zulu17.28.13-ca-jdk17.0.0-win_x64
   Default locale: pt_BR, platform encoding: Cp1252
   OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+
+Passo 2 - Se está instalado vá para o passo "..."
+          Se NÃO está instalado vá para o passo "..."
 
 ~~~
