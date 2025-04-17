@@ -60,6 +60,10 @@ Passo 1 - realizar a pesquisa e localizar o site "oracle"
 ~~~
 ![image](https://github.com/user-attachments/assets/b0144be6-2452-4b69-84cf-fad5ac950a6e)
 ~~~
+- ao clicar na opção JDK21, conforme a imagem abaixo
+~~~
+
+~~~
 Passo 2 - realizar o download
 
 - Como visto na imagem acima, clique na opção jdk21
