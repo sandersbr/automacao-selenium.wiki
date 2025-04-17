@@ -1,0 +1,1 @@
+Configurar as variáveis de ambiente do windows
