@@ -62,24 +62,25 @@ Passo 1 - realizar a pesquisa e localizar o site "oracle"
 ~~~
 - ao clicar na opção JDK21, conforme a imagem abaixo
 ~~~
-
-~~~
-Passo 2 - realizar o download
-
-- Como visto na imagem acima, clique na opção jdk21
-~~~
 ![image](https://github.com/user-attachments/assets/7a23c361-23dc-40db-a555-4e846b34ac8b)
+~~~
+- role para baixo, conforme a imagem abaixo
+~~~
 ![image](https://github.com/user-attachments/assets/ddedf136-edda-46d5-bf77-23947f799349)
+~~~
+- ao clicar na opção WINDOWS, conforme a imagem abaixo
+~~~
 ![image](https://github.com/user-attachments/assets/4b3285c2-68c4-471e-8198-55230a46cb26)
+~~~
+- ao clicar no link do instalador, "x64 Installer", para o download, conforme a imagem abaixo
+~~~
 ![image](https://github.com/user-attachments/assets/59340eba-fdaa-4c9f-b38a-695d5d37e51d)
+~~~
+- ao clicar no link do instalador, "x64 Installer", para o download será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
+~~~
 https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe
 ![image](https://github.com/user-attachments/assets/3ebf6701-c3d2-4a91-8956-e3d5207d1410)
 ~~~
 
+-
 
-
-
-
-- ao clicar no botão Download de Java para Desktops será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
-
-~~~
