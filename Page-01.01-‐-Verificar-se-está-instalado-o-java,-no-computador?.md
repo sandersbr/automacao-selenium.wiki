@@ -39,4 +39,7 @@ parte 1 - verificar se existe java instalado no seu computado windows:
   Java(TM) SE Runtime Environment (build 23.0.1+11-39)
   Java HotSpot(TM) 64-Bit Server VM (build 23.0.1+11-39, mixed mode, sharing)
 
+parte 2 - Se está instalado vá para o passo "..."
+          Se NÃO está instalado vá para o passo "..."
+
 ~~~
