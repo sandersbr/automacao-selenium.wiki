@@ -12,6 +12,38 @@ Requisitos
 * **Está instalado o browser, no computador? _(Em nosso caso o Google Chrome)_** 
 * **Está instalado o driver, no computador? _(Em nosso caso o chromewebdriver)_** 
 
+ROTEIRO
+----
+* JAVA
+  * verificar
+  * baixar
+  * instalar
+  * conferir
+* MAVEN
+  * verificar
+  * baixar
+  * instalar
+  * conferir
+* VARIAVEIS DE AMBIENTE
+  * JAVA
+  * MAVEN
+* DRIVER E BROWSER
+  * verificar
+  * baixar
+  * instalar
+  * conferir
+* ECLIPSE IDE
+  * PROJETO MAVEN
+  * POM.xml
+    * importar as bibliotecas do selenium incorporando as dependências do selenium no arquivo pom.xml
+  *Criar nossa classe para rodar o teste em selenium;
+  *Editar e executar o fonte da nossa primeira automação web;
+	
+
+
+***
+
+
 \
 **Mais a frente vamos orientar como:**
 
