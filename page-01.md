@@ -1,3 +1,8 @@
+Conteúdo da página 01
+
+Vamos apresentar as atividades que vamos realizar para operacionalizar o computador para realizar nossa primeira automação web.
+
+
 
 # ATIVIDADES
 _sistema operacional windows_
