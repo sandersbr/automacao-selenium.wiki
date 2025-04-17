@@ -4,7 +4,7 @@ Vamos apresentar as atividades que vamos realizar para operacionalizar o computa
 
 
 
-ATIVIDADES
+##### ATIVIDADES
 _sistema operacional windows_
 
 
