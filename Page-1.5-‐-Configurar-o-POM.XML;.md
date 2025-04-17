@@ -1,0 +1,1 @@
+Page 1.5 - Configurar o POM.XML;
