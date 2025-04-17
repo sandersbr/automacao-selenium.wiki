@@ -16,6 +16,7 @@ Page 01.01.01 ‐ Baixar, instalar o java;
 **passos**
 
 ~~~
+EXEMPLO 01
 Passo 1 - verificar se existe java instalado no seu computado windows:
 
 - abra seu browser
