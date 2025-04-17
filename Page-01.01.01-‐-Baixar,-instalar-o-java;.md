@@ -76,6 +76,8 @@ Passo 1 - realizar a pesquisa e localizar o site "oracle"
 ~~~
 ![image](https://github.com/user-attachments/assets/59340eba-fdaa-4c9f-b38a-695d5d37e51d)
 ~~~
+Passo 2 - realizar o download
+
 - ao clicar no link do instalador, "x64 Installer", para o download será direcionado para a URL abaixo e será exibida a caixa de diálogo do download, conforme a imagem abaixo
 ~~~
 https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe
