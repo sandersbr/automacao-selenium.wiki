@@ -4,8 +4,17 @@ Vamos apresentar as lista de atividades que vamos precisar realizar para operaci
 
 
 
-Atividades
+Requisitos
 ----
+* **Está instalado o java, no computador?** 
+* **Está instalado o maven, no computador?** 
+* **Está instalado o eclipse, no computador?** 
+* **Está instalado o browser, no computador? _(Em nosso caso o Google Chrome)_** 
+* **Está instalado o driver, no computador? _(Em nosso caso o chromewebdriver)_** 
+
+\
+**Mais a frente vamos orientar como:**
+
 * **Verificar se está instalado o java e o maven no computador?** 
 
   <ins>Se não existe</ins> , então:
@@ -17,9 +26,9 @@ Atividades
 
 * **Baixar, instalar o eclipse IDE**;
   
-* Criar nosso primeiro projeto com o eclipse;
+* **Criar nosso primeiro projeto com o eclipse**;
     
-* Baixar chromewebdriver e integrar ao projeto;
+* **Baixar chromewebdriver e integrar ao projeto**;
 
 
     |Binary|Platform|URL|HTTP status|
@@ -27,9 +36,9 @@ Atividades
     | chrome       | win64    | https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.95/win64/chrome-win64.zip        | 200         |
     | chromedriver | win64    | https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.95/win64/chromedriver-win64.zip  | 200         |
 	
-* Configurar o POM.XML;   
+* **Configurar o POM.XML**;   
 
-* Criar nossa classe para rodar o teste em selenium;
+* **Criar nossa classe para rodar o teste em selenium**;
 
-* Editar e executar o fonte da nossa primeira automação;
+* **Editar e executar o fonte da nossa primeira automação**;
 	
