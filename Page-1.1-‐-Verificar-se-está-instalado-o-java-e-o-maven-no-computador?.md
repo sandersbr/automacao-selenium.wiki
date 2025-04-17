@@ -8,9 +8,9 @@
   • **verificar se existe o java e o maven no computador:**
   
     abra o cmd, digite o comando abaixo e clique Enter
-    java - version
+    java -version
     abra o cmd, digite o comando abaixo e clique Enter	
-	mvn --version
+    mvn --version
 
 
 ***
