@@ -1,14 +1,14 @@
 \
-**Page 1.1 - Verificar se está instalado o java e o maven no computador?**
+**Page 1.1 - Verificar se está instalado o maven, no computador?**
 
 
 ***
 
 
-  • **verificar se existe o java e o maven no computador:**
+  • **Verificar se existe o maven, no computador:**
   
-    abra o cmd, digite o comando abaixo e clique Enter	
-    mvn --version
+    abra o cmd, digite o comando abaixo e clique Enter
+    mvn -version
 
 
 ***
@@ -17,15 +17,23 @@
 **passos**
 
 ~~~
-parte 2 - verificar se existe maven instalado no seu computado windows:
+parte 1 - verificar se existe o maven instalado no seu computador windows:
 
-- Abra o prompt de comandos do windows. 
+- Abra o prompt de comandos do windows.
+ 
   Exemplo: comando de teclado: winkey + R
 
-- Será exibida a janela do prompt. 
-  Nela digite o comando: mvn --version
+- Será exibida a janela executar. 
 
-- Espera-se que sejam exibidas informações do java que está instalado no seu computador
+  Nela digite o comando: cmd
+  E clique Enter
+
+- Será exibida a janela do prompt. 
+
+  Nela digite o comando: mvn -version
+
+- Espera-se que sejam exibidas informações do java que está instalado no seu computador.
+
   Exemplo:
   Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
   Maven home: C:\maven\apache-maven-3.9.9
