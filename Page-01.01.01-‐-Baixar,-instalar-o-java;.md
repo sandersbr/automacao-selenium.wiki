@@ -1,22 +1,18 @@
 Page 01.01.01 ‐ Baixar, instalar o java;
 
-
 ***
 
-
-  • baixar e instalar o java:
-  
-        https://www.java.com/pt-BR/
-	    https://www.oracle.com/br/java/technologies/downloads/
+**Neste documento apresento dois exemplos para realizar o download do java para seu computador windows.**
+* um através do site [www.java.com.br/](https://www.java.com/pt-BR/)
+* outro através do site ...
 
 
-***
-
+\
+**EXEMPLO 1**
 
 **passos**
 
 ~~~
-EXEMPLO 01
 Passo 1 - verificar se existe java instalado no seu computado windows:
 
 - abra seu browser
