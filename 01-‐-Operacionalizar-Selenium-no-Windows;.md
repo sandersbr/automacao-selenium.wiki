@@ -3,6 +3,24 @@ Fortaleza, segunda-feira, 21 de abril de 2025
 ----
 
 **Nosso ambiente:**
+* Maquina Virtual: VM Oracle;
+* Sistema Operacional: Windows 11;
+* Java: jdk-21.0.3_windows-x64_bin;
+* Maven: apache-maven-3.9.9-bin.zip;
+* Configurar as variáveis de ambiente do Windows;
+* Web Browser: Google Chrome;
+* Driver: Chromedriver;
+* Eclipse IDE;
+* Criar um projeto maven;
+* POM.xml;
+* Criar uma Classe java para executar o teste selenium:
+* Editar nosso primeiro código da nossa classe java;
+
+
+***
+
+
+
  
 * ##### Maquina Virtual: VM Oracle:
   Requisito:
