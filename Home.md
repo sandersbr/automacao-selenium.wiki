@@ -1,3 +1,4 @@
+conteúdo: ✔ 🛠 🔴🟠🟡🟢🔵🟣🟤⚫⚪
 Welcome to the automacao-selenium wiki!
 
 > [!NOTE]
