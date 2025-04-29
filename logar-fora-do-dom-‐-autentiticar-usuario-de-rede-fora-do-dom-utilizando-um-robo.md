@@ -1,10 +1,11 @@
 1. robô simples
 2. robô complexo
+3. robô que armazena login e senha em uma variável e cola ao invés de digitas
 
 
 ***
 
-1. robô simples
+### 1. robô simples
 
 ```java
 
@@ -63,7 +64,7 @@ public class FormularioTest {
 ```
 
 
-2. robô complexo
+### 2. robô complexo
 
 ```java
 
@@ -374,6 +375,65 @@ public class CadastrarConvenioBancarioTest {
      }
     
 }
+
+
+```
+
+### 3. robô que armazena login e senha em uma variável e cola ao invés de digitas
+
+```java
+
+import org.junit.Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import java.awt.*;
+import java.awt.datatransfer.StringSelection;
+import java.awt.event.KeyEvent;
+
+public class FormularioTest {
+
+    public void colarComRobot(Robot robot, String texto) throws Exception {
+        // Copia a string para a área de transferência
+        StringSelection selecao = new StringSelection(texto);
+        Toolkit.getDefaultToolkit().getSystemClipboard().setContents(selecao, null);
+
+        // Ctrl + V
+        robot.keyPress(KeyEvent.VK_CONTROL);
+        robot.keyPress(KeyEvent.VK_V);
+        robot.keyRelease(KeyEvent.VK_V);
+        robot.keyRelease(KeyEvent.VK_CONTROL);
+
+        Thread.sleep(500); // pausa para garantir que o texto seja colado
+    }
+
+    @Test
+    public void TestarElementosDoFormulario() throws Exception {
+        System.setProperty("webdriver.chrome.driver", "C:/driver/chromedriver.exe");
+        WebDriver navegador = new ChromeDriver();
+        navegador.get("https://the-internet.herokuapp.com/basic_auth");
+
+        Thread.sleep(2000); // Espera o popup
+
+        Robot robot = new Robot();
+
+        // Cola o usuário
+        colarComRobot(robot, "admin");
+
+        // Tab para ir para o campo de senha
+        robot.keyPress(KeyEvent.VK_TAB);
+        robot.keyRelease(KeyEvent.VK_TAB);
+        Thread.sleep(500);
+
+        // Cola a senha
+        colarComRobot(robot, "admin");
+
+        // Pressiona Enter
+        robot.keyPress(KeyEvent.VK_ENTER);
+        robot.keyRelease(KeyEvent.VK_ENTER);
+    }
+}
+
 
 
 ```
