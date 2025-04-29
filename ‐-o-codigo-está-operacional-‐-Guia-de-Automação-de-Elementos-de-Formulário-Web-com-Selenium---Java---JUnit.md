@@ -4,6 +4,7 @@ Fortaleza, segunda-feira, 28 de abril de 2025
 
 ***
 
+
 # Automacao de Formularios Web com Selenium + JUnit (Java)
 
 ## Estrutura Padrao
@@ -28,14 +29,14 @@ public class FormularioTest {
         driver.get("https://url-do-seu-formulario.com");
     }
 
-    @After
-    public void tearDown() {
-        driver.quit();
-    }
-
     @Test
     public void preencherFormulario() {
         // Exemplos de interacoes estao listados abaixo
+    }
+
+    @After
+    public void tearDown() {
+        driver.quit();
     }
 }
 ```
@@ -221,6 +222,224 @@ imagem.click();
 
 ---
 
+## 11. Modal (Pop-up)
+
+**Localizacao:**
+
+```java
+WebElement modal = driver.findElement(By.id("modalId"));
+```
+
+**Interacao:**
+
+```java
+modal.click(); // ou qualquer outra interação
+```
+
+---
+
+## 12. Mensagem de Erro
+
+**Localizacao:**
+
+```java
+WebElement erro = driver.findElement(By.className("erro-class"));
+```
+
+**Interacao:**
+
+```java
+String mensagemErro = erro.getText();
+```
+
+---
+
+## 13. Lista de Itens (`<ul>` / `<ol>`)
+
+**Localizacao:**
+
+```java
+List<WebElement> itens = driver.findElements(By.tagName("li"));
+```
+
+**Interacao:**
+
+```java
+for (WebElement item : itens) {
+    System.out.println(item.getText());
+}
+```
+
+---
+
+## 14. Divs e Containers (`<div>`)
+
+**Localizacao:**
+
+```java
+WebElement div = driver.findElement(By.className("classeDiv"));
+```
+
+**Interacao:**
+
+```java
+div.click();
+```
+
+---
+
+## 15. Data e Hora (`<input type="date">` / `<input type="time">`)
+
+**Localizacao:**
+
+```java
+WebElement data = driver.findElement(By.id("dataId"));
+```
+
+**Interacao:**
+
+```java
+data.sendKeys("2025-05-01");
+```
+
+---
+
+## 16. Pesquisar/Buscar (`<input type="search">`)
+
+**Localizacao:**
+
+```java
+WebElement buscar = driver.findElement(By.id("buscarId"));
+```
+
+**Interacao:**
+
+```java
+buscar.sendKeys("Palavra chave");
+```
+
+---
+
+## 17. Filtros de Busca (`<input type="checkbox" class="filter">`)
+
+**Localizacao:**
+
+```java
+WebElement filtro = driver.findElement(By.className("filter-class"));
+```
+
+**Interacao:**
+
+```java
+filtro.click(); // Marca ou desmarca filtro
+```
+
+---
+
+## 18. Caixa de Texto de Senha (`<input type="password">`)
+
+**Localizacao:**
+
+```java
+WebElement senha = driver.findElement(By.id("senhaId"));
+```
+
+**Interacao:**
+
+```java
+senha.sendKeys("minhaSenha123");
+```
+
+---
+
+## 19. Icones ou Imagens como Links (`<img src="link-to-image">`)
+
+**Localizacao:**
+
+```java
+WebElement imagemLink = driver.findElement(By.tagName("img"));
+```
+
+**Interacao:**
+
+```java
+imagemLink.click();
+```
+
+---
+
+## 20. Dropdown com valores predefinidos
+
+**Localizacao:**
+
+```java
+WebElement dropdown = driver.findElement(By.id("dropdownId"));
+Select select = new Select(dropdown);
+```
+
+**Interacao:**
+
+```java
+select.selectByVisibleText("Escolha uma opção");
+```
+
+---
+
+## 21. Tabelas HTML (`<table>`)
+
+**Localizacao:**
+
+```java
+WebElement tabela = driver.findElement(By.id("tabelaId"));
+List<WebElement> linhas = tabela.findElements(By.tagName("tr"));
+```
+
+**Interacao:**
+
+```java
+for (WebElement linha : linhas) {
+    System.out.println(linha.getText());
+}
+```
+
+---
+
+## 22. Elementos Visíveis ou Invisíveis (`<div style="display:none">`)
+
+**Localizacao:**
+
+```java
+WebElement invisivel = driver.findElement(By.id("invisivelId"));
+```
+
+**Interacao:**
+
+```java
+if (invisivel.isDisplayed()) {
+    System.out.println("Elemento visível");
+} else {
+    System.out.println("Elemento invisível");
+}
+```
+
+---
+
+## 23. Interacoes em Background (Javascript)
+
+**Localizacao:**
+
+```java
+JavascriptExecutor js = (JavascriptExecutor) driver;
+```
+
+**Interacao:**
+
+```java
+js.executeScript("window.scrollBy(0,250)");
+```
+
+---
+
 # Exemplo Pratico com Todos os Elementos
 
 ```java
@@ -241,11 +460,6 @@ public class FormularioTest {
     public void setUp() {
         driver = new ChromeDriver();
         driver.get("https://url-do-seu-formulario.com");
-    }
-
-    @After
-    public void tearDown() {
-        driver.quit();
     }
 
     @Test
@@ -276,12 +490,18 @@ public class FormularioTest {
         selectMultiple.selectByVisibleText("Opcao A");
         selectMultiple.selectByVisibleText("Opcao B");
 
-        WebElement uploadArquivo = driver.findElement(By.id("uploadId"));
-        uploadArquivo.sendKeys("/caminho/do/arquivo.txt");
-
         WebElement botao = driver.findElement(By.id("botaoId"));
         botao.click();
+
+        WebElement link = driver.findElement(By.linkText("Clique Aqui"));
+        link.click();
+    }
+
+    @After
+    public void tearDown() {
+        driver.quit();
     }
 }
 ```
 
+---
