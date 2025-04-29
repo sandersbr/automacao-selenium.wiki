@@ -1,6 +1,6 @@
 
 ```java
-		System.setProperty("webdriver.chromedriver.driver", "C:/driver/chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "C:/driver/chromedriver.exe");
 		
 		/*
 		 * 
