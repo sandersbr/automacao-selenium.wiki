@@ -174,14 +174,30 @@ for(WebElement option: options){
     }
 }
 
-
-
+Assert.assertTrue(encontrou);
 ~~~
 --
 
 ***
 ~~~java
-aqui
+// combo de múltipla escolha
+
+WebElement elemento = driver.findElement(By.id("elementosForm:escolaridade"));
+
+Select combo = new Select(elemento);
+
+combo.selectByVisibleTest("Natacao");
+combo.selectByVisibleTest("Corrida");
+combo.selectByVisibleTest("O que eh esporte");
+
+// verificar se foram marcadas 3 opções
+List<WebElement> allSelectedOptions = combo.getAllSelectedOptions();
+Assert.assertEquals(3, allSelectedOptions.size());
+
+// desselecionar uma opção do combo de multipla escolha
+// desmarcar uma opção do combo de multipla escolha
+combo.deselectByVisibleText("Corrida");
+
 ~~~
 --
 
