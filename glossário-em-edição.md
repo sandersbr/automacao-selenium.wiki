@@ -98,21 +98,34 @@ tasklist | findstr chromedriver
 tasklist | findstr chrome
 
 
-❌ Para encerrar o processo do chromedriver:
+// Para encerrar o processo do chromedriver:
 
 taskkill /F /IM chromedriver.exe
 
 
-❌ Para encerrar o processo do chrome (usado nos testes automatizados):
+// Para encerrar o processo do chrome (usado nos testes automatizados):
 
 taskkill /F /IM chrome.exe
-
 ~~~
 --
 
 ***
 ~~~java
+// Encontrar um elemento html 
 
+driver.findElement();
+
+// Encontrar um elemento html pelo id
+
+driver.findElement(By.id(null));
+
+// Encontrar um elemento html pelo id e click
+
+driver.findElement(By.id(null)).click;
+
+// Encontrar um elemento html pelo id e escreva 
+
+driver.findElement(By.id(null)).sendKeys(null);
 ~~~
 --
 
