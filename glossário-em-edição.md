@@ -30,11 +30,6 @@ System.setPrperty("webdriver.gecko.driver","C:\\driver\\geckodriver.exe");
 System.setPrperty("webdriver.ie.driver","C:/driver/iedriver.exe");
 //ou
 System.setPrperty("webdriver.ie.driver","C:\\driver\\iedriver.exe");
-//ou
-System.setPrperty();
-ou
-System.setPrperty();
-
 ~~~
 --
 
@@ -56,6 +51,16 @@ WebDriver driver = new IEDriver();
 // navegar para a página web ou arquivo da página web
 
 driver.get("https://www.google.com");
+
+driver.get("file:///user/index.html");
+// da forma acima só irá funcionar se o arquivo estiver neste caminho
+// ou seja se o código ou o projeto for criado em outra maquina ou não irá funcionar ou será necessário ter o mesmo caminho no outro computador
+// já da forma que está sendo utilizado mais abaixo não importa a máquina.
+
+
+caminho dinâmico
+
+driver.get("file:///" + System.getProperty("user.dir") + "src/main/resources/index.html");
 ~~~
 --
 
@@ -107,7 +112,7 @@ taskkill /F /IM chrome.exe
 
 ***
 ~~~java
-aqui
+
 ~~~
 --
 
