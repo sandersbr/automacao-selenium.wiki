@@ -35,7 +35,7 @@ System.setPrperty("webdriver.ie.driver","C:\\driver\\iedriver.exe");
 
 ***
 ~~~java
-// instanciar o navegador de intenet
+// instanciar o navegador de internet
 // abrir o navegador de internet
 
 WebDriver driver = new ChromeDriver();
@@ -131,13 +131,32 @@ driver.findElement(By.id(null)).sendKeys(null);
 
 ***
 ~~~java
-aqui
+// verificar se o elemento está selecionado 
+// verificar se o elemento está marcado
+// verificar se o radio button pou checkbox está marcado
+
+Assert.asserTrue(driver.findElement(null).isSelected());
+
 ~~~
 --
 
 ***
 ~~~java
-aqui
+// como interagir com combo box
+
+// como verificar a opção que foi selecionada
+
+WebElement elemento = driver.findElement(By.id("elementosForm:escolaridade"));
+
+Select combo = new Select(elemento);
+combo.selectByIndex(2);  //inicia com 0, ou seja a primeira posição será sempre 0 (zero)
+combo.selectByValue("Superior");
+combo.selectByVisibleText("2o grau completo");
+
+Assert.assertEquals("2o grau completo", combo.getFirstSelectedOption().getText());
+
+
+
 ~~~
 --
 
