@@ -157,6 +157,25 @@ Assert.assertEquals("2o grau completo", combo.getFirstSelectedOption().getText()
 
 
 
+// verificar as opções do combo box
+
+WebElement elemento = driver.findElement(By.id("elementosForm:escolaridade"));
+
+Select combo = new Select(elemento);
+
+List<WebElement> options = combo.getOptions();
+Assert.assertEquals(8, options.size());
+
+boolean encontrou = false;
+
+for(WebElement option: options){
+    if(option.getTest().equals("Mestrado")){
+        encontrou = true;
+    }
+}
+
+
+
 ~~~
 --
 
