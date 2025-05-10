@@ -19,21 +19,22 @@ asserEquals(1,1);
 ~~~java
 // setar caminho do executável nas propriedades
 
-System.setPrperty("webdriver.chrome.driver","c:/driver/chromedriver.exe");
-ou
-System.setPrperty("webdriver.chrome.driver","c:\\driver\\chromedriver.exe");
-ou
-System.setPrperty("webdriver.gecko.driver",""c:/driver/geckodriver.exe");
-ou
-System.setPrperty("webdriver.gecko.driver",""c:\\driver\\geckodriver.exe");
-ou
-System.setPrperty("webdriver.ie.driver",""c:/driver/iedriver.exe");
-ou
-System.setPrperty("webdriver.ie.driver",""c:\\driver\\iedriver.exe");
-ou
+System.setPrperty("webdriver.chrome.driver","C:/driver/chromedriver.exe");
+//ou
+System.setPrperty("webdriver.chrome.driver","C:\\driver\\chromedriver.exe");
+//ou
+System.setPrperty("webdriver.gecko.driver","C:/driver/geckodriver.exe");
+//ou
+System.setPrperty("webdriver.gecko.driver","C:\\driver\\geckodriver.exe");
+//ou
+System.setPrperty("webdriver.ie.driver","C:/driver/iedriver.exe");
+//ou
+System.setPrperty("webdriver.ie.driver","C:\\driver\\iedriver.exe");
+//ou
 System.setPrperty();
 ou
 System.setPrperty();
+
 ~~~
 --
 
