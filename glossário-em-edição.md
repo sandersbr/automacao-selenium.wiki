@@ -219,19 +219,49 @@ driver.findELement(By.linkText("Voltar")).click();
 
 ***
 ~~~java
-aqui
+// Alert Simples
+// o alert está externo a página
+
+driver.findElement(By.id("alert").click();
+// acima ocorreu a ação de clicar no botão
+// ao clicar no botão foi exibido o alert com o botçao OK
+
+Alert alerta = driver.switchTo().alert();
+
+alert.accept();
+
+Assert.assertEquals("Alert Simples". alert.getText());
 ~~~
 --
 
 ***
 ~~~java
-aqui
+// Alert confirm
+driver.findElement(By.id("alert").click();
+// acima ocorreu a ação de clicar no botão
+// ao clicar no botão foi exibido o alert confirm, ou seja, no alert há o botão cancelar e o botão OK
+
+Alert alerta = driver.switchTo().alert();
+
+alerta.accept();    // executa ação de confirmar o alert ou seja o mesmo que clicar no botão ok
+alerta.dismisst();  // executa ação de cancelar  o alert ou seja o mesmo que clicar no botão cancelar
 ~~~
 --
 
 ***
 ~~~java
-aqui
+
+// Alert prompt
+driver.findElement(By.id("alert").click();
+// acima ocorreu a ação de clicar no botão
+// ao clicar no botão foi exibido o alert prompt, ou seja, no alert que há uma campo de texto e o botão OK
+
+Alert alerta = driver.switchTo().alert();
+
+alerta.sendKeys("12");
+alert.accept();    // executa ação de confirmar o alert ou seja o mesmo que clicar no botão ok
+//ou
+alert.dismisst();  // executa ação de cancelar  o alert ou seja o mesmo que clicar no botão cancelar
 ~~~
 --
 
