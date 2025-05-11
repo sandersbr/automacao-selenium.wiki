@@ -203,13 +203,17 @@ combo.deselectByVisibleText("Corrida");
 
 ***
 ~~~java
-aqui
+// interagir com botões
+driver.findElement(By.id(null)).click;
 ~~~
 --
 
 ***
 ~~~java
-aqui
+// link
+driver.findELement(By.linkText("Voltar")).click();
+
+
 ~~~
 --
 
