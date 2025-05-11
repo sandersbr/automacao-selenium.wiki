@@ -342,7 +342,24 @@ public void setUp(){
 
 ***
 ~~~java
-aqui
+// quando usar a anotações @before e @after 
+// o webdriver tem que ser uma variavel global
+//exemplo
+
+public class teste {
+
+    private WebDriver driver;
+
+    @Before
+    public void inicializa(){
+
+    }
+    
+    @after
+    public void finaliza(){
+
+    }
+}
 ~~~
 --
 
