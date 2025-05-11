@@ -267,31 +267,76 @@ alert.dismisst();  // executa ação de cancelar  o alert ou seja o mesmo que cl
 
 ***
 ~~~java
-aqui
+//Frames
+driver.switchTo.frame("frame1");
+driver.switchTo.defaultContent();
+
 ~~~
 --
 
 ***
 ~~~java
-aqui
+//janela
+
+// ao clicar no botão será exibida outra janela
+driver.findELement(BY.id("buttonPopEasy")).click();
+driver.switchTo().window("Popup");
+driver.findElement(By.tagName("textarea")).sendKeys("Deu certo?");
+driver.close();   // comando para fechar a janela atual que é a janela do popup. não estamos usando o quit pois ele fecharia o navegador com todas as janelas
+//agora vamos voltar o foco para a janela corrente
+driver.switchTo().window("");
+driver.findElement(By.tagName("textarea")).sendKeys("e agora?");
 ~~~
 --
 
 ***
 ~~~java
-aqui
+// WindowHandle 
+// exemplo: janela sem nome
+// WindowHandle é uma estrutura para gerenciar várias janelas
+// WindowHandle está acessível diretamente no driver
+// o driver possui um coleção de todas as janelas que ele está gerenciando
+
+// neste exemplo vamos escrever na segunda janela, voltar para a primeira e escrever nela
+
+System.out.println(driver.getWindowHandle());  // vai implimir                      2147483649
+System.out.println(driver.getWindowHandles());  // vai implimir a coleção           2147483649, 2147483657
+
+driver.switchTo().window((String) driver.getWindowHandles().toArray()[1]);  // lembre que a posição 1 é 0 e a posição 2 é 1
+driver.findElement(null).sendKeys("Deu certo?");
+driver.switchTo().window((String) driver.getWindowHandles().toArray()[0]);  // lembre que a posição 1 é 0 e a posição 2 é 1
+driver.findElement(null).sendKeys("e agora?");
 ~~~
 --
 
 ***
 ~~~java
-aqui
+@Before
+public void setUp(){
+
+    // insira o código que será executando antes de cada teste
+    // por exemplo
+    // se você pretende testar um cadastro você pode colocar aqui 
+    // todo o código desde o apontamento do executável do driver até o acesso á página web que será testada  
+
+}
+
+//exemplo setUp ou inicializa
 ~~~
 --
 
 ***
 ~~~java
-aqui
+@after
+ public void tearDown(){
+
+    // insira o código que será executando antes de cada teste
+    // por exemplo
+    // comando para fechar o navegador de internet
+    driver.quit();
+}
+
+//tearDown ou finaliza
 ~~~
 --
 
