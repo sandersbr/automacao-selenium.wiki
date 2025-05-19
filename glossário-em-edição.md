@@ -41,6 +41,23 @@ System.setPrperty("webdriver.ie.driver","C:\\driver\\iedriver.exe");
 WebDriver driver = new ChromeDriver();
 WebDriver driver = new FirefoxDriver();
 WebDriver driver = new IEDriver();
+
+
+        try {
+            driver = new ChromeDriver(); // abre o navegador
+
+            // Verifica se há janelas abertas
+            if (!driver.getWindowHandles().isEmpty()) {
+                System.out.println("Navegador foi aberto com sucesso.");
+            } else {
+                System.out.println("Navegador não abriu corretamente.");
+            }
+
+            // driver.quit();
+        } catch (Exception e) {
+            System.out.println("Erro ao abrir o navegador: " + e.getMessage());
+        }
+
 ~~~
 --
 
