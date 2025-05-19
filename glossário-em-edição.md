@@ -393,7 +393,10 @@ public class teste {
 
 ***
 ~~~java
-aqui
+
+        // Espera implicita
+        driver.manage().timeouts().implicitlyWait(7, TimeUnit.SECONDS);
+
 ~~~
 --
 
