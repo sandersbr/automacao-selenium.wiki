@@ -402,7 +402,83 @@ public class teste {
 
 ***
 ~~~java
-aqui
+Vamos contextualizar o uso da espera explícita (explicit wait) no Selenium 3.4.0 com Java, explicando o porquê, o como e quando usá-la.
+
+📌 O que é uma Espera Explícita?
+No Selenium, a espera explícita é usada para aguardar que uma condição específica aconteça antes de prosseguir com a execução do teste. Ela é particularmente útil em aplicações web dinâmicas, onde elementos podem demorar para aparecer, se tornarem clicáveis, visíveis ou disponíveis para interação.
+
+✅ Por que usar Espera Explícita?
+Durante a automação de testes, é comum encontrar erros como:
+
+NoSuchElementException
+
+ElementNotVisibleException
+
+ElementNotInteractableException
+
+Esses erros geralmente ocorrem porque o Selenium tentou interagir com um elemento que ainda não estava pronto na tela.
+
+A espera explícita resolve isso aguardando, por exemplo:
+
+até que o elemento exista no DOM,
+
+até que esteja visível,
+
+até que esteja clicável.
+
+🧪 Exemplo com WebDriverWait (Selenium 3.4.0)
+java
+Copiar
+Editar
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class ExemploEsperaExplicita {
+    public static void main(String[] args) {
+        System.setProperty("webdriver.chrome.driver", "caminho/para/chromedriver.exe");
+        WebDriver driver = new ChromeDriver();
+
+        driver.get("https://exemplo.com");
+
+        // Cria um WebDriverWait com tempo máximo de 10 segundos
+        WebDriverWait wait = new WebDriverWait(driver, 10);
+
+        // Espera até que o botão esteja clicável
+        WebElement botao = wait.until(
+            ExpectedConditions.elementToBeClickable(By.id("botaoSalvar"))
+        );
+
+        // Após a espera, clica no botão
+        botao.click();
+
+        driver.quit();
+    }
+}
+🧠 Quando usar a Espera Explícita?
+Use espera explícita quando:
+
+O elemento leva um tempo para aparecer ou ficar clicável.
+
+Há animações, AJAX ou carregamento dinâmico na página.
+
+Um alerta, modal ou conteúdo é carregado após uma ação.
+
+🔍 Principais condições do ExpectedConditions
+visibilityOfElementLocated(By locator)
+
+elementToBeClickable(By locator)
+
+presenceOfElementLocated(By locator)
+
+textToBePresentInElementLocated(By locator, "texto")
+
+frameToBeAvailableAndSwitchToIt(By locator)
+
+
 ~~~
 --
 
