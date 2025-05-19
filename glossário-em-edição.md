@@ -58,6 +58,17 @@ WebDriver driver = new IEDriver();
             System.out.println("Erro ao abrir o navegador: " + e.getMessage());
         }
 
+        //verificar a url da janela aberta 
+        String urlInicial = driver.getCurrentUrl();
+
+        if (urlInicial.equals("data:,")) {
+            System.out.println("Abriu com sucesso a navegador de internet(google chrome)");
+        } else {
+            System.out.println("erro");
+
+            System.out.println("[OK] - Acessando a url informada");
+        }
+
 ~~~
 --
 
