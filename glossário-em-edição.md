@@ -484,7 +484,36 @@ frameToBeAvailableAndSwitchToIt(By locator)
 
 ***
 ~~~java
-aqui
+#### espere até o usuário pressionar ENTER
+
+// Espera até o usuário pressionar ENTER
+        Scanner scanner = new Scanner(System.in);
+        scanner.nextLine();
+
+Explicação:
+Scanner scanner = new Scanner(System.in);: cria um scanner para ler a entrada do teclado.
+
+scanner.nextLine();: aguarda até o usuário pressionar ENTER.
+
+Esse recurso é útil para dar tempo de visualizar o navegador aberto antes que ele se feche.
+
+
+
+// Espera o ENTER
+        System.in.read();
+
+
+
+📌 Diferenças entre "System.in.read()" e "Scanner.nextLine()":
+
+Método | Bloqueia até... | Permite ler outras entradas depois? | Mais simples para...
+-- | -- | -- | --
+System.in.read() | Um byte/ENTER | Não muito prático para múltiplas | Simples "pause"
+Scanner.nextLine() | ENTER | Sim, pode ler várias entradas | Entradas de texto
+
+
+
+
 ~~~
 --
 
