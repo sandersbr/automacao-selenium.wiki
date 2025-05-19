@@ -525,7 +525,28 @@ aqui
 
 ***
 ~~~java
-aqui
+        // Localiza o submenu (que só aparece após o hover)
+        WebElement subMenu = driver.findElement(By.id("submenu_convenio_bancario"));
+
+        // Cria a instância do Actions
+        Actions actions = new Actions(driver);
+
+        // Realiza o hover no menu e clica no submenu
+        actions.moveToElement(menuPrincipal).pause(1000).click(subMenu).build().perform();
+
+
+A classe Actions do Selenium WebDriver é utilizada para simular interações mais avançadas com o usuário, como movimentos do mouse, cliques duplos, arrastar e soltar, e principalmente passar o mouse (hover) em menus — algo comum em aplicações com componentes como o RichFaces.
+
+Abaixo está um exemplo básico de como usar a classe Actions com Selenium 3.4.0 e Java para simular um hover + clique em um menu oculto:
+
+
+🛠 Dicas importantes:
+O método .pause(1000) dá um tempo para o submenu aparecer (1 segundo = 1000 ms). Em alguns casos, pode ser substituído por WebDriverWait com ExpectedConditions.visibilityOf(...).
+
+Se o submenu não for clicável diretamente, talvez você precise clicar com JavaScriptExecutor ou usar a classe Robot.
+
+Caso use RichFaces, os componentes são carregados dinamicamente, então use esperas explícitas.
+
 ~~~
 --
 
